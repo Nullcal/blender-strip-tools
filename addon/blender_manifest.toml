@@ -1,0 +1,9 @@
+schema_version = "1.0.0"
+id = "obi_totonoe"
+version = "1.1.2"
+name = "Strip Tidy"
+tagline = "Straighten cross lines and fair outlines of curved quad strips"
+maintainer = "Nullcal"
+type = "add-on"
+blender_version_min = "5.1.0"
+license = ["SPDX:GPL-3.0-or-later"]
